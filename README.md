@@ -1,5 +1,6 @@
 # Hangman_c
-WHAT IS HANGMAN:\n 
+WHAT IS HANGMAN:
+
     A random word will be selected.
     You can choose between two modes:
     - Guess the letter
@@ -9,7 +10,8 @@ WHAT IS HANGMAN:\n
     Guess the word correctly to WIN!
     If you use all 7 attempts, GAME OVER!
 
-HOW TO RUN:\n
+HOW TO RUN:
+
     Open the "Hangman.c" file in the VS code and simply compile and run the code.
     Make sure the "game.c" and the "Hangman.c" files are in the same folder.
 
