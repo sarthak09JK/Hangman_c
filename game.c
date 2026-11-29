@@ -167,7 +167,7 @@ int logic_word(char *fword, char *display)
     int wfound = 0;
 
     printf("\nEnter word: ");
-    scanf("%19s", gword);
+    scanf("%10s", gword);
 
     for(int i = 0; i < strlen(gword); i++)
     {
